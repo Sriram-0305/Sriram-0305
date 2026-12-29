@@ -47,4 +47,4 @@ A role-based attendance management system with a gamification engine.
 
 --- -->
 
-📫 [LinkedIn]([https://www.linkedin.com/in/sriramshivanadhuni-a175872b7)](https://www.linkedin.com/in/sriram-shivanadhuni-a175872b7/)
+📫 [LinkedIn](https://www.linkedin.com/in/sriram-shivanadhuni-a175872b7/)
