@@ -7,7 +7,6 @@ I'm a **Java Developer** who enjoys turning ideas into secure, scalable full-sta
 - 🧩 Practicing **Data Structures & Algorithms** on LeetCode
 - 🤝 Looking to collaborate on **Java / Spring Boot projects**
 - 🎓 BTech (IoT), Kakatiya Institute of Technology & Science, Warangal
-- 😄 Fun fact: *(write one real line, e.g. what got you into coding)*
 
 ---
 
@@ -35,6 +34,7 @@ A full-stack service marketplace connecting customers with local professionals.
 
 ### [AttendTrack](https://github.com/Sriram-0305/AttendTrack) · [Live Demo](https://attend-track-one.vercel.app)
 A role-based attendance management system with a gamification engine.
+`MongoDB` `Express.js` `React.js` `Node.js`
 - Admin, Faculty and Student dashboards with role-based access
 - Points, streaks, levels and badges to encourage attendance
 - Analytics with automatic at-risk student flagging (below 75%)
@@ -47,4 +47,4 @@ A role-based attendance management system with a gamification engine.
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/sriramshivanadhuni-a175872b7) · 🧩 LeetCode: *(add your link)*
+📫 [LinkedIn](https://www.linkedin.com/in/sriramshivanadhuni-a175872b7)
