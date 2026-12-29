@@ -22,7 +22,7 @@ I'm a **Java Developer** who enjoys turning ideas into secure, scalable full-sta
 
 ---
 
-## 🚀 Featured Projects
+<!-- ## 🚀 Featured Projects
 
 ### [ServicePoint](https://github.com/Sriram-0305/ServicePoint)
 A full-stack service marketplace connecting customers with local professionals.
@@ -39,12 +39,12 @@ A role-based attendance management system with a gamification engine.
 - Points, streaks, levels and badges to encourage attendance
 - Analytics with automatic at-risk student flagging (below 75%)
 
----
+--- -->
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 
 ![Sriram's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sriram-0305&show_icons=true&theme=default)
 
----
+--- -->
 
-📫 [LinkedIn](https://www.linkedin.com/in/sriramshivanadhuni-a175872b7)
+📫 [LinkedIn]([https://www.linkedin.com/in/sriramshivanadhuni-a175872b7)](https://www.linkedin.com/in/sriram-shivanadhuni-a175872b7/)
